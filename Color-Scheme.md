@@ -1,10 +1,11 @@
 The color scheme for the application is listed below
 
-* Background - #FAFAFA
-* Primary - #FA6400
-* Secondary - #D0D0D0
-* Caption - #DFDFDF
-* Accent - #FA6400
+* Background - [#FAFAFA](https://www.google.com/search?q=fafafa%20color%20picker)
+* Primary - [#FA6400](https://www.google.com/search?q=fa6400%20color%20picker)
+* Primary Light- [#FFD8BD](https://www.google.com/search?q=ffd8bd%20color%20picker)
+* Secondary - [#D0D0D0](https://www.google.com/search?q=d0d0d0%20color%20picker)
+* Caption - [#DFDFDF](https://www.google.com/search?q=dfdfdf%20color%20picker)
+* Accent - [#FA6400](https://www.google.com/search?q=fa6400%20color%20picker)
 
 ## Reference Image  
 
