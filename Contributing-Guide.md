@@ -5,3 +5,4 @@ Follow the [official firebase documentation](https://firebase.google.com/docs/fl
 - Name the firebase project `Opus`.
 - Before adding apps, go to `Authentication` under `Develop`, and click on `Set up sign-in method`. Enable `Email/Password` and click `Save`.
 - Android package name: `com.practikality.opus`
+- iOS Bundle identifier: `com.practikality.opus`
